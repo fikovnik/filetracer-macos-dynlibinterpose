@@ -1,0 +1,5 @@
+filetracer
+test
+*.dSYM/
+*.dylib
+*.nb.html
